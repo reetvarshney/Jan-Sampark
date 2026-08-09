@@ -2,7 +2,7 @@
 
 A government scheme eligibility portal for Indian citizens.
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 18+ 
@@ -24,7 +24,7 @@ pnpm dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-## 🏗️ Build for Production
+##  Build for Production
 
 ```bash
 npm run build
@@ -57,25 +57,5 @@ jan-sampark/
             └── FloatingChatbot.tsx # Assistant chatbot widget
 ```
 
-## 🎨 Tech Stack
 
-- **React 18** + TypeScript
-- **Vite** – build tool
-- **Motion (Framer Motion)** – animations
-- **Lucide React** – icons
-- **Tailwind CSS** – utility classes
-- **Sora** + **Noto Sans Devanagari** – fonts
 
-## 🔧 Customization
-
-- **Schemes data**: Edit `SCHEMES` array in `ResultsPage.tsx`
-- **NGOs data**: Edit `NGOS` array in `ResultsPage.tsx`
-- **Chatbot responses**: Edit `getBotResponse()` in `FloatingChatbot.tsx`
-- **Form fields**: Edit constants at top of `FormPage.tsx`
-
-## 📝 Notes
-
-- The app uses `motion/react` (not `framer-motion`) as the import path
-- All components use inline styles for portability (no shadcn/ui dependency)
-- The floating chatbot appears on all pages
-- Voice input UI is present but actual speech recognition requires Web Speech API integration
