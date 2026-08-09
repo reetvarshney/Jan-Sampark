@@ -1,0 +1,9 @@
+intent_name,department,portal_link,helpline
+scheme_agriculture,Agriculture Department,https://pmkisan.gov.in,155261
+scheme_healthcare,Health Department,https://pmjay.gov.in,14555
+scheme_education,Education Department,https://scholarships.gov.in,1800-111-555
+scheme_housing,Housing Department,https://pmaymis.gov.in,1800-11-3377
+scheme_business,MSME / Banking,https://www.standupmitra.in,1800-180-1111
+complaint_electricity,Power Utility (state),https://www.upcl.org,1912
+complaint_water,Water / Jal Board,https://jal.gov.in,1916
+info_general,General Administration,https://www.india.gov.in,1800-11-3377

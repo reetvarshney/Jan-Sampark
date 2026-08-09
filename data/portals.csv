@@ -1,0 +1,386 @@
+id,category,state,department_name,portal_link,helpline,office_address,working_hours,email
+1,Education Support,Goa,Education Department,https://education.goa.gov.in/,18001805522,Goa School Education,10AM-6PM,edu@goa.gov.in
+2,Housing Scheme,West Bengal,Housing Board,https://housingindia.gov.in/,1800-11-3377,West Bengal Housing Board,10AM-6PM,housing@westbengal.gov.in
+3,RTI Helpline,Jharkhand,RTI Portal,https://rtionline.gov.in/,1963,CIC Jharkhand,10AM-6PM,rti@nic.in
+4,Legal Aid,West Bengal,Legal Services Authority,https://nalsa.gov.in/,15100,West Bengal Legal Aid HQ,10AM-5PM,nalsa@nic.in
+5,Aadhaar Support,Goa,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Goa,24x7,help@uidai.gov.in
+6,Labour Issues,Nagaland,Labour Department,https://labour.gov.in/,14434,Nagaland Labour Commissioner,10AM-6PM,labour@nagaland.gov.in
+7,Passport Services,Jharkhand,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Jharkhand,10AM-5PM,passportsupport@mea.gov.in
+8,Legal Aid,Tamil Nadu,Legal Services Authority,https://nalsa.gov.in/,15100,Tamil Nadu Legal Aid HQ,10AM-5PM,nalsa@nic.in
+9,RTI Helpline,Assam,RTI Portal,https://rtionline.gov.in/,1963,CIC Assam,10AM-6PM,rti@nic.in
+10,Health Services,Tamil Nadu,Health Department,https://health.tamilnadu.gov.in/,104,Tamil Nadu Health Directorate,24x7,health@tamilnadu.gov.in
+11,Legal Aid,Rajasthan,Legal Services Authority,https://nalsa.gov.in/,15100,Rajasthan Legal Aid HQ,10AM-5PM,nalsa@nic.in
+12,RTI Helpline,Andhra Pradesh,RTI Portal,https://rtionline.gov.in/,1963,CIC Andhra Pradesh,10AM-6PM,rti@nic.in
+13,Financial Assistance,Karnataka,Social Welfare,https://socialjustice.gov.in/,14567,Karnataka Social Welfare Dept,10AM-6PM,sw@karnataka.gov.in
+14,Women Helpline,Chhattisgarh,Women & Child Development,https://wcd.chhattisgarh.gov.in/,181,Chhattisgarh WCD Directorate,24x7,wcd@chhattisgarh.gov.in
+15,Legal Aid,Uttarakhand,Legal Services Authority,https://nalsa.gov.in/,15100,Uttarakhand Legal Aid HQ,10AM-5PM,nalsa@nic.in
+16,Domestic Violence,National,Women Helpline,https://ncw.gov.in/,181,National One Stop Centre,24x7,osc@gov.gov.in
+17,Consumer Grievance,Tripura,Consumer Forum,https://consumerhelpline.gov.in/,1915,Tripura Consumer Court,10AM-6PM,consumer@tripura.gov.in
+18,Domestic Violence,West Bengal,Women Helpline,https://ncw.gov.in/,181,West Bengal One Stop Centre,24x7,osc@westbengal.gov.in
+19,Police Helpline,Telangana,Police Department,https://police.telangana.gov.in/,112,Telangana Police HQ,24x7,police@telangana.gov.in
+20,Passport Services,Uttar Pradesh,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Uttar Pradesh,10AM-5PM,passportsupport@mea.gov.in
+21,Domestic Violence,Himachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Himachal Pradesh One Stop Centre,24x7,osc@himachalpradesh.gov.in
+22,Housing Scheme,Uttarakhand,Housing Board,https://housingindia.gov.in/,1800-11-3377,Uttarakhand Housing Board,10AM-6PM,housing@uttarakhand.gov.in
+23,Financial Assistance,Maharashtra,Social Welfare,https://socialjustice.gov.in/,14567,Maharashtra Social Welfare Dept,10AM-6PM,sw@maharashtra.gov.in
+24,Domestic Violence,Nagaland,Women Helpline,https://ncw.gov.in/,181,Nagaland One Stop Centre,24x7,osc@nagaland.gov.in
+25,Education Support,Sikkim,Education Department,https://education.sikkim.gov.in/,18001805522,Sikkim School Education,10AM-6PM,edu@sikkim.gov.in
+26,Health Services,Telangana,Health Department,https://health.telangana.gov.in/,104,Telangana Health Directorate,24x7,health@telangana.gov.in
+27,Health Services,Bihar,Health Department,https://health.bihar.gov.in/,104,Bihar Health Directorate,24x7,health@bihar.gov.in
+28,Legal Aid,Goa,Legal Services Authority,https://nalsa.gov.in/,15100,Goa Legal Aid HQ,10AM-5PM,nalsa@nic.in
+29,Labour Issues,Haryana,Labour Department,https://labour.gov.in/,14434,Haryana Labour Commissioner,10AM-6PM,labour@haryana.gov.in
+30,Education Support,Mizoram,Education Department,https://education.mizoram.gov.in/,18001805522,Mizoram School Education,10AM-6PM,edu@mizoram.gov.in
+31,Domestic Violence,Telangana,Women Helpline,https://ncw.gov.in/,181,Telangana One Stop Centre,24x7,osc@telangana.gov.in
+32,Women Helpline,Madhya Pradesh,Women & Child Development,https://wcd.madhyapradesh.gov.in/,181,Madhya Pradesh WCD Directorate,24x7,wcd@madhyapradesh.gov.in
+33,Cybercrime,Tripura,Cyber Crime Police,https://cybercrime.gov.in/,1930,Tripura Cyber Cell,24x7,cyber@tripura.gov.in
+34,Legal Aid,Tripura,Legal Services Authority,https://nalsa.gov.in/,15100,Tripura Legal Aid HQ,10AM-5PM,nalsa@nic.in
+35,Education Support,Andhra Pradesh,Education Department,https://education.andhrapradesh.gov.in/,18001805522,Andhra Pradesh School Education,10AM-6PM,edu@andhrapradesh.gov.in
+36,Housing Scheme,Uttarakhand,Housing Board,https://housingindia.gov.in/,1800-11-3377,Uttarakhand Housing Board,10AM-6PM,housing@uttarakhand.gov.in
+37,Labour Issues,Uttarakhand,Labour Department,https://labour.gov.in/,14434,Uttarakhand Labour Commissioner,10AM-6PM,labour@uttarakhand.gov.in
+38,Child Welfare,Karnataka,Childline India,https://childlineindia.org/,1098,Karnataka ICDS Office,24x7,childline@nic.in
+39,Housing Scheme,Gujarat,Housing Board,https://housingindia.gov.in/,1800-11-3377,Gujarat Housing Board,10AM-6PM,housing@gujarat.gov.in
+40,Financial Assistance,Arunachal Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Arunachal Pradesh Social Welfare Dept,10AM-6PM,sw@arunachalpradesh.gov.in
+41,Education Support,Meghalaya,Education Department,https://education.meghalaya.gov.in/,18001805522,Meghalaya School Education,10AM-6PM,edu@meghalaya.gov.in
+42,RTI Helpline,Mizoram,RTI Portal,https://rtionline.gov.in/,1963,CIC Mizoram,10AM-6PM,rti@nic.in
+43,Women Helpline,Assam,Women & Child Development,https://wcd.assam.gov.in/,181,Assam WCD Directorate,24x7,wcd@assam.gov.in
+44,Consumer Grievance,Chhattisgarh,Consumer Forum,https://consumerhelpline.gov.in/,1915,Chhattisgarh Consumer Court,10AM-6PM,consumer@chhattisgarh.gov.in
+45,Education Support,Himachal Pradesh,Education Department,https://education.himachalpradesh.gov.in/,18001805522,Himachal Pradesh School Education,10AM-6PM,edu@himachalpradesh.gov.in
+46,Child Welfare,Rajasthan,Childline India,https://childlineindia.org/,1098,Rajasthan ICDS Office,24x7,childline@nic.in
+47,Aadhaar Support,Mizoram,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Mizoram,24x7,help@uidai.gov.in
+48,Women Helpline,Karnataka,Women & Child Development,https://wcd.karnataka.gov.in/,181,Karnataka WCD Directorate,24x7,wcd@karnataka.gov.in
+49,Financial Assistance,Himachal Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Himachal Pradesh Social Welfare Dept,10AM-6PM,sw@himachalpradesh.gov.in
+50,Financial Assistance,Assam,Social Welfare,https://socialjustice.gov.in/,14567,Assam Social Welfare Dept,10AM-6PM,sw@assam.gov.in
+51,Housing Scheme,Manipur,Housing Board,https://housingindia.gov.in/,1800-11-3377,Manipur Housing Board,10AM-6PM,housing@manipur.gov.in
+52,Financial Assistance,Gujarat,Social Welfare,https://socialjustice.gov.in/,14567,Gujarat Social Welfare Dept,10AM-6PM,sw@gujarat.gov.in
+53,Domestic Violence,Sikkim,Women Helpline,https://ncw.gov.in/,181,Sikkim One Stop Centre,24x7,osc@sikkim.gov.in
+54,Financial Assistance,Telangana,Social Welfare,https://socialjustice.gov.in/,14567,Telangana Social Welfare Dept,10AM-6PM,sw@telangana.gov.in
+55,Legal Aid,Gujarat,Legal Services Authority,https://nalsa.gov.in/,15100,Gujarat Legal Aid HQ,10AM-5PM,nalsa@nic.in
+56,Child Welfare,Manipur,Childline India,https://childlineindia.org/,1098,Manipur ICDS Office,24x7,childline@nic.in
+57,Housing Scheme,Mizoram,Housing Board,https://housingindia.gov.in/,1800-11-3377,Mizoram Housing Board,10AM-6PM,housing@mizoram.gov.in
+58,RTI Helpline,Punjab,RTI Portal,https://rtionline.gov.in/,1963,CIC Punjab,10AM-6PM,rti@nic.in
+59,Cybercrime,Tripura,Cyber Crime Police,https://cybercrime.gov.in/,1930,Tripura Cyber Cell,24x7,cyber@tripura.gov.in
+60,Domestic Violence,Uttarakhand,Women Helpline,https://ncw.gov.in/,181,Uttarakhand One Stop Centre,24x7,osc@uttarakhand.gov.in
+61,Child Welfare,Uttarakhand,Childline India,https://childlineindia.org/,1098,Uttarakhand ICDS Office,24x7,childline@nic.in
+62,Child Welfare,Haryana,Childline India,https://childlineindia.org/,1098,Haryana ICDS Office,24x7,childline@nic.in
+63,Child Welfare,Maharashtra,Childline India,https://childlineindia.org/,1098,Maharashtra ICDS Office,24x7,childline@nic.in
+64,Cybercrime,National,Cyber Crime Police,https://cybercrime.gov.in/,1930,National Cyber Cell,24x7,cyber@gov.gov.in
+65,Cybercrime,Goa,Cyber Crime Police,https://cybercrime.gov.in/,1930,Goa Cyber Cell,24x7,cyber@goa.gov.in
+66,Police Helpline,Tamil Nadu,Police Department,https://police.tamilnadu.gov.in/,112,Tamil Nadu Police HQ,24x7,police@tamilnadu.gov.in
+67,RTI Helpline,Karnataka,RTI Portal,https://rtionline.gov.in/,1963,CIC Karnataka,10AM-6PM,rti@nic.in
+68,Housing Scheme,Tamil Nadu,Housing Board,https://housingindia.gov.in/,1800-11-3377,Tamil Nadu Housing Board,10AM-6PM,housing@tamilnadu.gov.in
+69,Health Services,Jharkhand,Health Department,https://health.jharkhand.gov.in/,104,Jharkhand Health Directorate,24x7,health@jharkhand.gov.in
+70,RTI Helpline,Meghalaya,RTI Portal,https://rtionline.gov.in/,1963,CIC Meghalaya,10AM-6PM,rti@nic.in
+71,Health Services,Arunachal Pradesh,Health Department,https://health.arunachalpradesh.gov.in/,104,Arunachal Pradesh Health Directorate,24x7,health@arunachalpradesh.gov.in
+72,Passport Services,National,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office National,10AM-5PM,passportsupport@mea.gov.in
+73,Aadhaar Support,Bihar,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Bihar,24x7,help@uidai.gov.in
+74,Aadhaar Support,Goa,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Goa,24x7,help@uidai.gov.in
+75,Domestic Violence,Haryana,Women Helpline,https://ncw.gov.in/,181,Haryana One Stop Centre,24x7,osc@haryana.gov.in
+76,Cybercrime,Goa,Cyber Crime Police,https://cybercrime.gov.in/,1930,Goa Cyber Cell,24x7,cyber@goa.gov.in
+77,Domestic Violence,Gujarat,Women Helpline,https://ncw.gov.in/,181,Gujarat One Stop Centre,24x7,osc@gujarat.gov.in
+78,Police Helpline,Andhra Pradesh,Police Department,https://police.andhrapradesh.gov.in/,112,Andhra Pradesh Police HQ,24x7,police@andhrapradesh.gov.in
+79,Labour Issues,Manipur,Labour Department,https://labour.gov.in/,14434,Manipur Labour Commissioner,10AM-6PM,labour@manipur.gov.in
+80,Financial Assistance,Sikkim,Social Welfare,https://socialjustice.gov.in/,14567,Sikkim Social Welfare Dept,10AM-6PM,sw@sikkim.gov.in
+81,Legal Aid,Tamil Nadu,Legal Services Authority,https://nalsa.gov.in/,15100,Tamil Nadu Legal Aid HQ,10AM-5PM,nalsa@nic.in
+82,Domestic Violence,Arunachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Arunachal Pradesh One Stop Centre,24x7,osc@arunachalpradesh.gov.in
+83,Consumer Grievance,Gujarat,Consumer Forum,https://consumerhelpline.gov.in/,1915,Gujarat Consumer Court,10AM-6PM,consumer@gujarat.gov.in
+84,Health Services,Uttar Pradesh,Health Department,https://health.uttarpradesh.gov.in/,104,Uttar Pradesh Health Directorate,24x7,health@uttarpradesh.gov.in
+85,Health Services,National,Health Department,https://health.gov.gov.in/,104,National Health Directorate,24x7,health@gov.gov.in
+86,Housing Scheme,Bihar,Housing Board,https://housingindia.gov.in/,1800-11-3377,Bihar Housing Board,10AM-6PM,housing@bihar.gov.in
+87,Health Services,Madhya Pradesh,Health Department,https://health.madhyapradesh.gov.in/,104,Madhya Pradesh Health Directorate,24x7,health@madhyapradesh.gov.in
+88,Legal Aid,National,Legal Services Authority,https://nalsa.gov.in/,15100,National Legal Aid HQ,10AM-5PM,nalsa@nic.in
+89,Labour Issues,Tripura,Labour Department,https://labour.gov.in/,14434,Tripura Labour Commissioner,10AM-6PM,labour@tripura.gov.in
+90,Labour Issues,Madhya Pradesh,Labour Department,https://labour.gov.in/,14434,Madhya Pradesh Labour Commissioner,10AM-6PM,labour@madhyapradesh.gov.in
+91,Cybercrime,Uttar Pradesh,Cyber Crime Police,https://cybercrime.gov.in/,1930,Uttar Pradesh Cyber Cell,24x7,cyber@uttarpradesh.gov.in
+92,Housing Scheme,Maharashtra,Housing Board,https://housingindia.gov.in/,1800-11-3377,Maharashtra Housing Board,10AM-6PM,housing@maharashtra.gov.in
+93,Aadhaar Support,Tripura,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Tripura,24x7,help@uidai.gov.in
+94,Child Welfare,Uttarakhand,Childline India,https://childlineindia.org/,1098,Uttarakhand ICDS Office,24x7,childline@nic.in
+95,Housing Scheme,Nagaland,Housing Board,https://housingindia.gov.in/,1800-11-3377,Nagaland Housing Board,10AM-6PM,housing@nagaland.gov.in
+96,Police Helpline,Goa,Police Department,https://police.goa.gov.in/,112,Goa Police HQ,24x7,police@goa.gov.in
+97,Child Welfare,Odisha,Childline India,https://childlineindia.org/,1098,Odisha ICDS Office,24x7,childline@nic.in
+98,Financial Assistance,Assam,Social Welfare,https://socialjustice.gov.in/,14567,Assam Social Welfare Dept,10AM-6PM,sw@assam.gov.in
+99,Labour Issues,Bihar,Labour Department,https://labour.gov.in/,14434,Bihar Labour Commissioner,10AM-6PM,labour@bihar.gov.in
+100,Child Welfare,Goa,Childline India,https://childlineindia.org/,1098,Goa ICDS Office,24x7,childline@nic.in
+101,Passport Services,Maharashtra,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Maharashtra,10AM-5PM,passportsupport@mea.gov.in
+102,Education Support,West Bengal,Education Department,https://education.westbengal.gov.in/,18001805522,West Bengal School Education,10AM-6PM,edu@westbengal.gov.in
+103,Labour Issues,Kerala,Labour Department,https://labour.gov.in/,14434,Kerala Labour Commissioner,10AM-6PM,labour@kerala.gov.in
+104,Health Services,Uttar Pradesh,Health Department,https://health.uttarpradesh.gov.in/,104,Uttar Pradesh Health Directorate,24x7,health@uttarpradesh.gov.in
+105,Domestic Violence,Rajasthan,Women Helpline,https://ncw.gov.in/,181,Rajasthan One Stop Centre,24x7,osc@rajasthan.gov.in
+106,Aadhaar Support,Andhra Pradesh,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Andhra Pradesh,24x7,help@uidai.gov.in
+107,Financial Assistance,Kerala,Social Welfare,https://socialjustice.gov.in/,14567,Kerala Social Welfare Dept,10AM-6PM,sw@kerala.gov.in
+108,Legal Aid,Telangana,Legal Services Authority,https://nalsa.gov.in/,15100,Telangana Legal Aid HQ,10AM-5PM,nalsa@nic.in
+109,Domestic Violence,Chhattisgarh,Women Helpline,https://ncw.gov.in/,181,Chhattisgarh One Stop Centre,24x7,osc@chhattisgarh.gov.in
+110,Domestic Violence,Uttarakhand,Women Helpline,https://ncw.gov.in/,181,Uttarakhand One Stop Centre,24x7,osc@uttarakhand.gov.in
+111,Education Support,Karnataka,Education Department,https://education.karnataka.gov.in/,18001805522,Karnataka School Education,10AM-6PM,edu@karnataka.gov.in
+112,Aadhaar Support,Jharkhand,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Jharkhand,24x7,help@uidai.gov.in
+113,Domestic Violence,Sikkim,Women Helpline,https://ncw.gov.in/,181,Sikkim One Stop Centre,24x7,osc@sikkim.gov.in
+114,Labour Issues,Telangana,Labour Department,https://labour.gov.in/,14434,Telangana Labour Commissioner,10AM-6PM,labour@telangana.gov.in
+115,Police Helpline,National,Police Department,https://police.gov.gov.in/,112,National Police HQ,24x7,police@gov.gov.in
+116,Passport Services,Telangana,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Telangana,10AM-5PM,passportsupport@mea.gov.in
+117,Education Support,Telangana,Education Department,https://education.telangana.gov.in/,18001805522,Telangana School Education,10AM-6PM,edu@telangana.gov.in
+118,Cybercrime,Kerala,Cyber Crime Police,https://cybercrime.gov.in/,1930,Kerala Cyber Cell,24x7,cyber@kerala.gov.in
+119,Labour Issues,Arunachal Pradesh,Labour Department,https://labour.gov.in/,14434,Arunachal Pradesh Labour Commissioner,10AM-6PM,labour@arunachalpradesh.gov.in
+120,RTI Helpline,Chhattisgarh,RTI Portal,https://rtionline.gov.in/,1963,CIC Chhattisgarh,10AM-6PM,rti@nic.in
+121,Cybercrime,Uttar Pradesh,Cyber Crime Police,https://cybercrime.gov.in/,1930,Uttar Pradesh Cyber Cell,24x7,cyber@uttarpradesh.gov.in
+122,Police Helpline,Bihar,Police Department,https://police.bihar.gov.in/,112,Bihar Police HQ,24x7,police@bihar.gov.in
+123,Aadhaar Support,Nagaland,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Nagaland,24x7,help@uidai.gov.in
+124,RTI Helpline,Karnataka,RTI Portal,https://rtionline.gov.in/,1963,CIC Karnataka,10AM-6PM,rti@nic.in
+125,Passport Services,Maharashtra,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Maharashtra,10AM-5PM,passportsupport@mea.gov.in
+126,RTI Helpline,Rajasthan,RTI Portal,https://rtionline.gov.in/,1963,CIC Rajasthan,10AM-6PM,rti@nic.in
+127,Education Support,Haryana,Education Department,https://education.haryana.gov.in/,18001805522,Haryana School Education,10AM-6PM,edu@haryana.gov.in
+128,Financial Assistance,Meghalaya,Social Welfare,https://socialjustice.gov.in/,14567,Meghalaya Social Welfare Dept,10AM-6PM,sw@meghalaya.gov.in
+129,Aadhaar Support,Meghalaya,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Meghalaya,24x7,help@uidai.gov.in
+130,Domestic Violence,Odisha,Women Helpline,https://ncw.gov.in/,181,Odisha One Stop Centre,24x7,osc@odisha.gov.in
+131,Women Helpline,Goa,Women & Child Development,https://wcd.goa.gov.in/,181,Goa WCD Directorate,24x7,wcd@goa.gov.in
+132,Police Helpline,Arunachal Pradesh,Police Department,https://police.arunachalpradesh.gov.in/,112,Arunachal Pradesh Police HQ,24x7,police@arunachalpradesh.gov.in
+133,Police Helpline,Bihar,Police Department,https://police.bihar.gov.in/,112,Bihar Police HQ,24x7,police@bihar.gov.in
+134,Police Helpline,Tamil Nadu,Police Department,https://police.tamilnadu.gov.in/,112,Tamil Nadu Police HQ,24x7,police@tamilnadu.gov.in
+135,Police Helpline,Uttar Pradesh,Police Department,https://police.uttarpradesh.gov.in/,112,Uttar Pradesh Police HQ,24x7,police@uttarpradesh.gov.in
+136,Women Helpline,Andhra Pradesh,Women & Child Development,https://wcd.andhrapradesh.gov.in/,181,Andhra Pradesh WCD Directorate,24x7,wcd@andhrapradesh.gov.in
+137,Consumer Grievance,Uttarakhand,Consumer Forum,https://consumerhelpline.gov.in/,1915,Uttarakhand Consumer Court,10AM-6PM,consumer@uttarakhand.gov.in
+138,Legal Aid,Sikkim,Legal Services Authority,https://nalsa.gov.in/,15100,Sikkim Legal Aid HQ,10AM-5PM,nalsa@nic.in
+139,Police Helpline,National,Police Department,https://police.gov.gov.in/,112,National Police HQ,24x7,police@gov.gov.in
+140,Financial Assistance,Nagaland,Social Welfare,https://socialjustice.gov.in/,14567,Nagaland Social Welfare Dept,10AM-6PM,sw@nagaland.gov.in
+141,Legal Aid,Andhra Pradesh,Legal Services Authority,https://nalsa.gov.in/,15100,Andhra Pradesh Legal Aid HQ,10AM-5PM,nalsa@nic.in
+142,Aadhaar Support,Karnataka,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Karnataka,24x7,help@uidai.gov.in
+143,Labour Issues,Chhattisgarh,Labour Department,https://labour.gov.in/,14434,Chhattisgarh Labour Commissioner,10AM-6PM,labour@chhattisgarh.gov.in
+144,Labour Issues,Assam,Labour Department,https://labour.gov.in/,14434,Assam Labour Commissioner,10AM-6PM,labour@assam.gov.in
+145,RTI Helpline,Jharkhand,RTI Portal,https://rtionline.gov.in/,1963,CIC Jharkhand,10AM-6PM,rti@nic.in
+146,Police Helpline,Uttar Pradesh,Police Department,https://police.uttarpradesh.gov.in/,112,Uttar Pradesh Police HQ,24x7,police@uttarpradesh.gov.in
+147,RTI Helpline,Chhattisgarh,RTI Portal,https://rtionline.gov.in/,1963,CIC Chhattisgarh,10AM-6PM,rti@nic.in
+148,Education Support,Bihar,Education Department,https://education.bihar.gov.in/,18001805522,Bihar School Education,10AM-6PM,edu@bihar.gov.in
+149,Consumer Grievance,Andhra Pradesh,Consumer Forum,https://consumerhelpline.gov.in/,1915,Andhra Pradesh Consumer Court,10AM-6PM,consumer@andhrapradesh.gov.in
+150,Passport Services,Rajasthan,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Rajasthan,10AM-5PM,passportsupport@mea.gov.in
+151,Police Helpline,Manipur,Police Department,https://police.manipur.gov.in/,112,Manipur Police HQ,24x7,police@manipur.gov.in
+152,Domestic Violence,Haryana,Women Helpline,https://ncw.gov.in/,181,Haryana One Stop Centre,24x7,osc@haryana.gov.in
+153,Consumer Grievance,Uttar Pradesh,Consumer Forum,https://consumerhelpline.gov.in/,1915,Uttar Pradesh Consumer Court,10AM-6PM,consumer@uttarpradesh.gov.in
+154,Child Welfare,Manipur,Childline India,https://childlineindia.org/,1098,Manipur ICDS Office,24x7,childline@nic.in
+155,Education Support,Arunachal Pradesh,Education Department,https://education.arunachalpradesh.gov.in/,18001805522,Arunachal Pradesh School Education,10AM-6PM,edu@arunachalpradesh.gov.in
+156,Passport Services,Uttarakhand,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Uttarakhand,10AM-5PM,passportsupport@mea.gov.in
+157,Health Services,Assam,Health Department,https://health.assam.gov.in/,104,Assam Health Directorate,24x7,health@assam.gov.in
+158,Health Services,Tripura,Health Department,https://health.tripura.gov.in/,104,Tripura Health Directorate,24x7,health@tripura.gov.in
+159,Education Support,Nagaland,Education Department,https://education.nagaland.gov.in/,18001805522,Nagaland School Education,10AM-6PM,edu@nagaland.gov.in
+160,Education Support,Goa,Education Department,https://education.goa.gov.in/,18001805522,Goa School Education,10AM-6PM,edu@goa.gov.in
+161,Police Helpline,Haryana,Police Department,https://police.haryana.gov.in/,112,Haryana Police HQ,24x7,police@haryana.gov.in
+162,Labour Issues,Gujarat,Labour Department,https://labour.gov.in/,14434,Gujarat Labour Commissioner,10AM-6PM,labour@gujarat.gov.in
+163,RTI Helpline,Mizoram,RTI Portal,https://rtionline.gov.in/,1963,CIC Mizoram,10AM-6PM,rti@nic.in
+164,Passport Services,National,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office National,10AM-5PM,passportsupport@mea.gov.in
+165,Cybercrime,Uttarakhand,Cyber Crime Police,https://cybercrime.gov.in/,1930,Uttarakhand Cyber Cell,24x7,cyber@uttarakhand.gov.in
+166,Women Helpline,Telangana,Women & Child Development,https://wcd.telangana.gov.in/,181,Telangana WCD Directorate,24x7,wcd@telangana.gov.in
+167,Housing Scheme,Sikkim,Housing Board,https://housingindia.gov.in/,1800-11-3377,Sikkim Housing Board,10AM-6PM,housing@sikkim.gov.in
+168,Health Services,Himachal Pradesh,Health Department,https://health.himachalpradesh.gov.in/,104,Himachal Pradesh Health Directorate,24x7,health@himachalpradesh.gov.in
+169,Domestic Violence,Goa,Women Helpline,https://ncw.gov.in/,181,Goa One Stop Centre,24x7,osc@goa.gov.in
+170,Aadhaar Support,Manipur,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Manipur,24x7,help@uidai.gov.in
+171,Cybercrime,Manipur,Cyber Crime Police,https://cybercrime.gov.in/,1930,Manipur Cyber Cell,24x7,cyber@manipur.gov.in
+172,Domestic Violence,Odisha,Women Helpline,https://ncw.gov.in/,181,Odisha One Stop Centre,24x7,osc@odisha.gov.in
+173,Women Helpline,Meghalaya,Women & Child Development,https://wcd.meghalaya.gov.in/,181,Meghalaya WCD Directorate,24x7,wcd@meghalaya.gov.in
+174,Financial Assistance,National,Social Welfare,https://socialjustice.gov.in/,14567,National Social Welfare Dept,10AM-6PM,sw@gov.gov.in
+175,Legal Aid,Karnataka,Legal Services Authority,https://nalsa.gov.in/,15100,Karnataka Legal Aid HQ,10AM-5PM,nalsa@nic.in
+176,Passport Services,Bihar,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Bihar,10AM-5PM,passportsupport@mea.gov.in
+177,Cybercrime,Sikkim,Cyber Crime Police,https://cybercrime.gov.in/,1930,Sikkim Cyber Cell,24x7,cyber@sikkim.gov.in
+178,Health Services,Haryana,Health Department,https://health.haryana.gov.in/,104,Haryana Health Directorate,24x7,health@haryana.gov.in
+179,Health Services,Nagaland,Health Department,https://health.nagaland.gov.in/,104,Nagaland Health Directorate,24x7,health@nagaland.gov.in
+180,RTI Helpline,Odisha,RTI Portal,https://rtionline.gov.in/,1963,CIC Odisha,10AM-6PM,rti@nic.in
+181,RTI Helpline,Rajasthan,RTI Portal,https://rtionline.gov.in/,1963,CIC Rajasthan,10AM-6PM,rti@nic.in
+182,RTI Helpline,National,RTI Portal,https://rtionline.gov.in/,1963,CIC National,10AM-6PM,rti@nic.in
+183,Passport Services,Odisha,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Odisha,10AM-5PM,passportsupport@mea.gov.in
+184,RTI Helpline,Meghalaya,RTI Portal,https://rtionline.gov.in/,1963,CIC Meghalaya,10AM-6PM,rti@nic.in
+185,Consumer Grievance,Assam,Consumer Forum,https://consumerhelpline.gov.in/,1915,Assam Consumer Court,10AM-6PM,consumer@assam.gov.in
+186,Education Support,Gujarat,Education Department,https://education.gujarat.gov.in/,18001805522,Gujarat School Education,10AM-6PM,edu@gujarat.gov.in
+187,Financial Assistance,Arunachal Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Arunachal Pradesh Social Welfare Dept,10AM-6PM,sw@arunachalpradesh.gov.in
+188,Health Services,Telangana,Health Department,https://health.telangana.gov.in/,104,Telangana Health Directorate,24x7,health@telangana.gov.in
+189,Child Welfare,Telangana,Childline India,https://childlineindia.org/,1098,Telangana ICDS Office,24x7,childline@nic.in
+190,Financial Assistance,Mizoram,Social Welfare,https://socialjustice.gov.in/,14567,Mizoram Social Welfare Dept,10AM-6PM,sw@mizoram.gov.in
+191,Women Helpline,Mizoram,Women & Child Development,https://wcd.mizoram.gov.in/,181,Mizoram WCD Directorate,24x7,wcd@mizoram.gov.in
+192,Health Services,Rajasthan,Health Department,https://health.rajasthan.gov.in/,104,Rajasthan Health Directorate,24x7,health@rajasthan.gov.in
+193,Child Welfare,Manipur,Childline India,https://childlineindia.org/,1098,Manipur ICDS Office,24x7,childline@nic.in
+194,Education Support,Haryana,Education Department,https://education.haryana.gov.in/,18001805522,Haryana School Education,10AM-6PM,edu@haryana.gov.in
+195,Education Support,National,Education Department,https://education.gov.gov.in/,18001805522,National School Education,10AM-6PM,edu@gov.gov.in
+196,Financial Assistance,National,Social Welfare,https://socialjustice.gov.in/,14567,National Social Welfare Dept,10AM-6PM,sw@gov.gov.in
+197,Education Support,Punjab,Education Department,https://education.punjab.gov.in/,18001805522,Punjab School Education,10AM-6PM,edu@punjab.gov.in
+198,RTI Helpline,Tamil Nadu,RTI Portal,https://rtionline.gov.in/,1963,CIC Tamil Nadu,10AM-6PM,rti@nic.in
+199,Health Services,Goa,Health Department,https://health.goa.gov.in/,104,Goa Health Directorate,24x7,health@goa.gov.in
+200,Police Helpline,Meghalaya,Police Department,https://police.meghalaya.gov.in/,112,Meghalaya Police HQ,24x7,police@meghalaya.gov.in
+201,Domestic Violence,Manipur,Women Helpline,https://ncw.gov.in/,181,Manipur One Stop Centre,24x7,osc@manipur.gov.in
+202,Health Services,Uttar Pradesh,Health Department,https://health.uttarpradesh.gov.in/,104,Uttar Pradesh Health Directorate,24x7,health@uttarpradesh.gov.in
+203,Labour Issues,Rajasthan,Labour Department,https://labour.gov.in/,14434,Rajasthan Labour Commissioner,10AM-6PM,labour@rajasthan.gov.in
+204,Financial Assistance,Rajasthan,Social Welfare,https://socialjustice.gov.in/,14567,Rajasthan Social Welfare Dept,10AM-6PM,sw@rajasthan.gov.in
+205,Consumer Grievance,Chhattisgarh,Consumer Forum,https://consumerhelpline.gov.in/,1915,Chhattisgarh Consumer Court,10AM-6PM,consumer@chhattisgarh.gov.in
+206,Health Services,Kerala,Health Department,https://health.kerala.gov.in/,104,Kerala Health Directorate,24x7,health@kerala.gov.in
+207,RTI Helpline,Rajasthan,RTI Portal,https://rtionline.gov.in/,1963,CIC Rajasthan,10AM-6PM,rti@nic.in
+208,Passport Services,Uttar Pradesh,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Uttar Pradesh,10AM-5PM,passportsupport@mea.gov.in
+209,Legal Aid,Andhra Pradesh,Legal Services Authority,https://nalsa.gov.in/,15100,Andhra Pradesh Legal Aid HQ,10AM-5PM,nalsa@nic.in
+210,Domestic Violence,National,Women Helpline,https://ncw.gov.in/,181,National One Stop Centre,24x7,osc@gov.gov.in
+211,Police Helpline,Maharashtra,Police Department,https://police.maharashtra.gov.in/,112,Maharashtra Police HQ,24x7,police@maharashtra.gov.in
+212,Domestic Violence,Bihar,Women Helpline,https://ncw.gov.in/,181,Bihar One Stop Centre,24x7,osc@bihar.gov.in
+213,Health Services,West Bengal,Health Department,https://health.westbengal.gov.in/,104,West Bengal Health Directorate,24x7,health@westbengal.gov.in
+214,Health Services,Assam,Health Department,https://health.assam.gov.in/,104,Assam Health Directorate,24x7,health@assam.gov.in
+215,Police Helpline,Meghalaya,Police Department,https://police.meghalaya.gov.in/,112,Meghalaya Police HQ,24x7,police@meghalaya.gov.in
+216,Domestic Violence,Karnataka,Women Helpline,https://ncw.gov.in/,181,Karnataka One Stop Centre,24x7,osc@karnataka.gov.in
+217,Financial Assistance,West Bengal,Social Welfare,https://socialjustice.gov.in/,14567,West Bengal Social Welfare Dept,10AM-6PM,sw@westbengal.gov.in
+218,Consumer Grievance,Punjab,Consumer Forum,https://consumerhelpline.gov.in/,1915,Punjab Consumer Court,10AM-6PM,consumer@punjab.gov.in
+219,Domestic Violence,Arunachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Arunachal Pradesh One Stop Centre,24x7,osc@arunachalpradesh.gov.in
+220,Legal Aid,Haryana,Legal Services Authority,https://nalsa.gov.in/,15100,Haryana Legal Aid HQ,10AM-5PM,nalsa@nic.in
+221,Child Welfare,Tamil Nadu,Childline India,https://childlineindia.org/,1098,Tamil Nadu ICDS Office,24x7,childline@nic.in
+222,Financial Assistance,Meghalaya,Social Welfare,https://socialjustice.gov.in/,14567,Meghalaya Social Welfare Dept,10AM-6PM,sw@meghalaya.gov.in
+223,Housing Scheme,Punjab,Housing Board,https://housingindia.gov.in/,1800-11-3377,Punjab Housing Board,10AM-6PM,housing@punjab.gov.in
+224,Domestic Violence,Arunachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Arunachal Pradesh One Stop Centre,24x7,osc@arunachalpradesh.gov.in
+225,Education Support,National,Education Department,https://education.gov.gov.in/,18001805522,National School Education,10AM-6PM,edu@gov.gov.in
+226,Legal Aid,West Bengal,Legal Services Authority,https://nalsa.gov.in/,15100,West Bengal Legal Aid HQ,10AM-5PM,nalsa@nic.in
+227,Police Helpline,Sikkim,Police Department,https://police.sikkim.gov.in/,112,Sikkim Police HQ,24x7,police@sikkim.gov.in
+228,Women Helpline,Arunachal Pradesh,Women & Child Development,https://wcd.arunachalpradesh.gov.in/,181,Arunachal Pradesh WCD Directorate,24x7,wcd@arunachalpradesh.gov.in
+229,Aadhaar Support,Telangana,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Telangana,24x7,help@uidai.gov.in
+230,Aadhaar Support,Rajasthan,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Rajasthan,24x7,help@uidai.gov.in
+231,RTI Helpline,Arunachal Pradesh,RTI Portal,https://rtionline.gov.in/,1963,CIC Arunachal Pradesh,10AM-6PM,rti@nic.in
+232,RTI Helpline,Madhya Pradesh,RTI Portal,https://rtionline.gov.in/,1963,CIC Madhya Pradesh,10AM-6PM,rti@nic.in
+233,Housing Scheme,Mizoram,Housing Board,https://housingindia.gov.in/,1800-11-3377,Mizoram Housing Board,10AM-6PM,housing@mizoram.gov.in
+234,Labour Issues,Rajasthan,Labour Department,https://labour.gov.in/,14434,Rajasthan Labour Commissioner,10AM-6PM,labour@rajasthan.gov.in
+235,Housing Scheme,Andhra Pradesh,Housing Board,https://housingindia.gov.in/,1800-11-3377,Andhra Pradesh Housing Board,10AM-6PM,housing@andhrapradesh.gov.in
+236,Aadhaar Support,Uttar Pradesh,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Uttar Pradesh,24x7,help@uidai.gov.in
+237,Aadhaar Support,Andhra Pradesh,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Andhra Pradesh,24x7,help@uidai.gov.in
+238,RTI Helpline,Meghalaya,RTI Portal,https://rtionline.gov.in/,1963,CIC Meghalaya,10AM-6PM,rti@nic.in
+239,Cybercrime,National,Cyber Crime Police,https://cybercrime.gov.in/,1930,National Cyber Cell,24x7,cyber@gov.gov.in
+240,Consumer Grievance,Jharkhand,Consumer Forum,https://consumerhelpline.gov.in/,1915,Jharkhand Consumer Court,10AM-6PM,consumer@jharkhand.gov.in
+241,Labour Issues,Manipur,Labour Department,https://labour.gov.in/,14434,Manipur Labour Commissioner,10AM-6PM,labour@manipur.gov.in
+242,Aadhaar Support,West Bengal,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office West Bengal,24x7,help@uidai.gov.in
+243,Aadhaar Support,Sikkim,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Sikkim,24x7,help@uidai.gov.in
+244,Women Helpline,Arunachal Pradesh,Women & Child Development,https://wcd.arunachalpradesh.gov.in/,181,Arunachal Pradesh WCD Directorate,24x7,wcd@arunachalpradesh.gov.in
+245,RTI Helpline,Telangana,RTI Portal,https://rtionline.gov.in/,1963,CIC Telangana,10AM-6PM,rti@nic.in
+246,Domestic Violence,Kerala,Women Helpline,https://ncw.gov.in/,181,Kerala One Stop Centre,24x7,osc@kerala.gov.in
+247,Labour Issues,Tripura,Labour Department,https://labour.gov.in/,14434,Tripura Labour Commissioner,10AM-6PM,labour@tripura.gov.in
+248,Education Support,Telangana,Education Department,https://education.telangana.gov.in/,18001805522,Telangana School Education,10AM-6PM,edu@telangana.gov.in
+249,Education Support,Kerala,Education Department,https://education.kerala.gov.in/,18001805522,Kerala School Education,10AM-6PM,edu@kerala.gov.in
+250,RTI Helpline,National,RTI Portal,https://rtionline.gov.in/,1963,CIC National,10AM-6PM,rti@nic.in
+251,Financial Assistance,Madhya Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Madhya Pradesh Social Welfare Dept,10AM-6PM,sw@madhyapradesh.gov.in
+252,Health Services,Karnataka,Health Department,https://health.karnataka.gov.in/,104,Karnataka Health Directorate,24x7,health@karnataka.gov.in
+253,Housing Scheme,Sikkim,Housing Board,https://housingindia.gov.in/,1800-11-3377,Sikkim Housing Board,10AM-6PM,housing@sikkim.gov.in
+254,Women Helpline,Uttarakhand,Women & Child Development,https://wcd.uttarakhand.gov.in/,181,Uttarakhand WCD Directorate,24x7,wcd@uttarakhand.gov.in
+255,Labour Issues,Andhra Pradesh,Labour Department,https://labour.gov.in/,14434,Andhra Pradesh Labour Commissioner,10AM-6PM,labour@andhrapradesh.gov.in
+256,Health Services,Rajasthan,Health Department,https://health.rajasthan.gov.in/,104,Rajasthan Health Directorate,24x7,health@rajasthan.gov.in
+257,Aadhaar Support,Telangana,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Telangana,24x7,help@uidai.gov.in
+258,Consumer Grievance,West Bengal,Consumer Forum,https://consumerhelpline.gov.in/,1915,West Bengal Consumer Court,10AM-6PM,consumer@westbengal.gov.in
+259,Aadhaar Support,Tripura,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Tripura,24x7,help@uidai.gov.in
+260,Police Helpline,Rajasthan,Police Department,https://police.rajasthan.gov.in/,112,Rajasthan Police HQ,24x7,police@rajasthan.gov.in
+261,Aadhaar Support,Odisha,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Odisha,24x7,help@uidai.gov.in
+262,Housing Scheme,Chhattisgarh,Housing Board,https://housingindia.gov.in/,1800-11-3377,Chhattisgarh Housing Board,10AM-6PM,housing@chhattisgarh.gov.in
+263,Passport Services,Rajasthan,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Rajasthan,10AM-5PM,passportsupport@mea.gov.in
+264,Legal Aid,Uttarakhand,Legal Services Authority,https://nalsa.gov.in/,15100,Uttarakhand Legal Aid HQ,10AM-5PM,nalsa@nic.in
+265,RTI Helpline,National,RTI Portal,https://rtionline.gov.in/,1963,CIC National,10AM-6PM,rti@nic.in
+266,Domestic Violence,Punjab,Women Helpline,https://ncw.gov.in/,181,Punjab One Stop Centre,24x7,osc@punjab.gov.in
+267,Domestic Violence,Karnataka,Women Helpline,https://ncw.gov.in/,181,Karnataka One Stop Centre,24x7,osc@karnataka.gov.in
+268,Labour Issues,Bihar,Labour Department,https://labour.gov.in/,14434,Bihar Labour Commissioner,10AM-6PM,labour@bihar.gov.in
+269,Consumer Grievance,Assam,Consumer Forum,https://consumerhelpline.gov.in/,1915,Assam Consumer Court,10AM-6PM,consumer@assam.gov.in
+270,Education Support,Kerala,Education Department,https://education.kerala.gov.in/,18001805522,Kerala School Education,10AM-6PM,edu@kerala.gov.in
+271,Health Services,Maharashtra,Health Department,https://health.maharashtra.gov.in/,104,Maharashtra Health Directorate,24x7,health@maharashtra.gov.in
+272,RTI Helpline,Sikkim,RTI Portal,https://rtionline.gov.in/,1963,CIC Sikkim,10AM-6PM,rti@nic.in
+273,Child Welfare,Odisha,Childline India,https://childlineindia.org/,1098,Odisha ICDS Office,24x7,childline@nic.in
+274,Domestic Violence,Mizoram,Women Helpline,https://ncw.gov.in/,181,Mizoram One Stop Centre,24x7,osc@mizoram.gov.in
+275,Financial Assistance,Himachal Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Himachal Pradesh Social Welfare Dept,10AM-6PM,sw@himachalpradesh.gov.in
+276,Police Helpline,Nagaland,Police Department,https://police.nagaland.gov.in/,112,Nagaland Police HQ,24x7,police@nagaland.gov.in
+277,Housing Scheme,Tamil Nadu,Housing Board,https://housingindia.gov.in/,1800-11-3377,Tamil Nadu Housing Board,10AM-6PM,housing@tamilnadu.gov.in
+278,Domestic Violence,Nagaland,Women Helpline,https://ncw.gov.in/,181,Nagaland One Stop Centre,24x7,osc@nagaland.gov.in
+279,Labour Issues,Tripura,Labour Department,https://labour.gov.in/,14434,Tripura Labour Commissioner,10AM-6PM,labour@tripura.gov.in
+280,Legal Aid,Tripura,Legal Services Authority,https://nalsa.gov.in/,15100,Tripura Legal Aid HQ,10AM-5PM,nalsa@nic.in
+281,Legal Aid,Tripura,Legal Services Authority,https://nalsa.gov.in/,15100,Tripura Legal Aid HQ,10AM-5PM,nalsa@nic.in
+282,Housing Scheme,Sikkim,Housing Board,https://housingindia.gov.in/,1800-11-3377,Sikkim Housing Board,10AM-6PM,housing@sikkim.gov.in
+283,Domestic Violence,Haryana,Women Helpline,https://ncw.gov.in/,181,Haryana One Stop Centre,24x7,osc@haryana.gov.in
+284,Police Helpline,Punjab,Police Department,https://police.punjab.gov.in/,112,Punjab Police HQ,24x7,police@punjab.gov.in
+285,Aadhaar Support,Tripura,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Tripura,24x7,help@uidai.gov.in
+286,Housing Scheme,National,Housing Board,https://housingindia.gov.in/,1800-11-3377,National Housing Board,10AM-6PM,housing@gov.gov.in
+287,Financial Assistance,Andhra Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Andhra Pradesh Social Welfare Dept,10AM-6PM,sw@andhrapradesh.gov.in
+288,Cybercrime,Rajasthan,Cyber Crime Police,https://cybercrime.gov.in/,1930,Rajasthan Cyber Cell,24x7,cyber@rajasthan.gov.in
+289,Child Welfare,Gujarat,Childline India,https://childlineindia.org/,1098,Gujarat ICDS Office,24x7,childline@nic.in
+290,Police Helpline,Punjab,Police Department,https://police.punjab.gov.in/,112,Punjab Police HQ,24x7,police@punjab.gov.in
+291,Child Welfare,Manipur,Childline India,https://childlineindia.org/,1098,Manipur ICDS Office,24x7,childline@nic.in
+292,Housing Scheme,Goa,Housing Board,https://housingindia.gov.in/,1800-11-3377,Goa Housing Board,10AM-6PM,housing@goa.gov.in
+293,Consumer Grievance,Bihar,Consumer Forum,https://consumerhelpline.gov.in/,1915,Bihar Consumer Court,10AM-6PM,consumer@bihar.gov.in
+294,Labour Issues,West Bengal,Labour Department,https://labour.gov.in/,14434,West Bengal Labour Commissioner,10AM-6PM,labour@westbengal.gov.in
+295,Domestic Violence,Arunachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Arunachal Pradesh One Stop Centre,24x7,osc@arunachalpradesh.gov.in
+296,Health Services,Tripura,Health Department,https://health.tripura.gov.in/,104,Tripura Health Directorate,24x7,health@tripura.gov.in
+297,Consumer Grievance,Bihar,Consumer Forum,https://consumerhelpline.gov.in/,1915,Bihar Consumer Court,10AM-6PM,consumer@bihar.gov.in
+298,Child Welfare,Telangana,Childline India,https://childlineindia.org/,1098,Telangana ICDS Office,24x7,childline@nic.in
+299,Domestic Violence,Madhya Pradesh,Women Helpline,https://ncw.gov.in/,181,Madhya Pradesh One Stop Centre,24x7,osc@madhyapradesh.gov.in
+300,Housing Scheme,Bihar,Housing Board,https://housingindia.gov.in/,1800-11-3377,Bihar Housing Board,10AM-6PM,housing@bihar.gov.in
+301,Financial Assistance,Meghalaya,Social Welfare,https://socialjustice.gov.in/,14567,Meghalaya Social Welfare Dept,10AM-6PM,sw@meghalaya.gov.in
+302,Financial Assistance,Madhya Pradesh,Social Welfare,https://socialjustice.gov.in/,14567,Madhya Pradesh Social Welfare Dept,10AM-6PM,sw@madhyapradesh.gov.in
+303,Legal Aid,Odisha,Legal Services Authority,https://nalsa.gov.in/,15100,Odisha Legal Aid HQ,10AM-5PM,nalsa@nic.in
+304,Aadhaar Support,Karnataka,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Karnataka,24x7,help@uidai.gov.in
+305,Legal Aid,Tripura,Legal Services Authority,https://nalsa.gov.in/,15100,Tripura Legal Aid HQ,10AM-5PM,nalsa@nic.in
+306,Education Support,Goa,Education Department,https://education.goa.gov.in/,18001805522,Goa School Education,10AM-6PM,edu@goa.gov.in
+307,Financial Assistance,National,Social Welfare,https://socialjustice.gov.in/,14567,National Social Welfare Dept,10AM-6PM,sw@gov.gov.in
+308,Labour Issues,Bihar,Labour Department,https://labour.gov.in/,14434,Bihar Labour Commissioner,10AM-6PM,labour@bihar.gov.in
+309,Aadhaar Support,Tripura,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Tripura,24x7,help@uidai.gov.in
+310,Legal Aid,Rajasthan,Legal Services Authority,https://nalsa.gov.in/,15100,Rajasthan Legal Aid HQ,10AM-5PM,nalsa@nic.in
+311,Women Helpline,Assam,Women & Child Development,https://wcd.assam.gov.in/,181,Assam WCD Directorate,24x7,wcd@assam.gov.in
+312,Housing Scheme,Odisha,Housing Board,https://housingindia.gov.in/,1800-11-3377,Odisha Housing Board,10AM-6PM,housing@odisha.gov.in
+313,Aadhaar Support,Himachal Pradesh,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Himachal Pradesh,24x7,help@uidai.gov.in
+314,Aadhaar Support,Nagaland,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Nagaland,24x7,help@uidai.gov.in
+315,RTI Helpline,National,RTI Portal,https://rtionline.gov.in/,1963,CIC National,10AM-6PM,rti@nic.in
+316,Child Welfare,Bihar,Childline India,https://childlineindia.org/,1098,Bihar ICDS Office,24x7,childline@nic.in
+317,RTI Helpline,Assam,RTI Portal,https://rtionline.gov.in/,1963,CIC Assam,10AM-6PM,rti@nic.in
+318,Labour Issues,Manipur,Labour Department,https://labour.gov.in/,14434,Manipur Labour Commissioner,10AM-6PM,labour@manipur.gov.in
+319,Police Helpline,Andhra Pradesh,Police Department,https://police.andhrapradesh.gov.in/,112,Andhra Pradesh Police HQ,24x7,police@andhrapradesh.gov.in
+320,Passport Services,Uttarakhand,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Uttarakhand,10AM-5PM,passportsupport@mea.gov.in
+321,RTI Helpline,Odisha,RTI Portal,https://rtionline.gov.in/,1963,CIC Odisha,10AM-6PM,rti@nic.in
+322,Women Helpline,Karnataka,Women & Child Development,https://wcd.karnataka.gov.in/,181,Karnataka WCD Directorate,24x7,wcd@karnataka.gov.in
+323,Domestic Violence,Arunachal Pradesh,Women Helpline,https://ncw.gov.in/,181,Arunachal Pradesh One Stop Centre,24x7,osc@arunachalpradesh.gov.in
+324,Police Helpline,National,Police Department,https://police.gov.gov.in/,112,National Police HQ,24x7,police@gov.gov.in
+325,Health Services,West Bengal,Health Department,https://health.westbengal.gov.in/,104,West Bengal Health Directorate,24x7,health@westbengal.gov.in
+326,Legal Aid,Jharkhand,Legal Services Authority,https://nalsa.gov.in/,15100,Jharkhand Legal Aid HQ,10AM-5PM,nalsa@nic.in
+327,Health Services,Karnataka,Health Department,https://health.karnataka.gov.in/,104,Karnataka Health Directorate,24x7,health@karnataka.gov.in
+328,Police Helpline,National,Police Department,https://police.gov.gov.in/,112,National Police HQ,24x7,police@gov.gov.in
+329,Aadhaar Support,Gujarat,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Gujarat,24x7,help@uidai.gov.in
+330,Domestic Violence,Jharkhand,Women Helpline,https://ncw.gov.in/,181,Jharkhand One Stop Centre,24x7,osc@jharkhand.gov.in
+331,Child Welfare,West Bengal,Childline India,https://childlineindia.org/,1098,West Bengal ICDS Office,24x7,childline@nic.in
+332,Housing Scheme,Karnataka,Housing Board,https://housingindia.gov.in/,1800-11-3377,Karnataka Housing Board,10AM-6PM,housing@karnataka.gov.in
+333,Women Helpline,Madhya Pradesh,Women & Child Development,https://wcd.madhyapradesh.gov.in/,181,Madhya Pradesh WCD Directorate,24x7,wcd@madhyapradesh.gov.in
+334,Health Services,West Bengal,Health Department,https://health.westbengal.gov.in/,104,West Bengal Health Directorate,24x7,health@westbengal.gov.in
+335,Health Services,Mizoram,Health Department,https://health.mizoram.gov.in/,104,Mizoram Health Directorate,24x7,health@mizoram.gov.in
+336,Police Helpline,Sikkim,Police Department,https://police.sikkim.gov.in/,112,Sikkim Police HQ,24x7,police@sikkim.gov.in
+337,RTI Helpline,Tripura,RTI Portal,https://rtionline.gov.in/,1963,CIC Tripura,10AM-6PM,rti@nic.in
+338,Aadhaar Support,West Bengal,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office West Bengal,24x7,help@uidai.gov.in
+339,Aadhaar Support,Himachal Pradesh,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Himachal Pradesh,24x7,help@uidai.gov.in
+340,Health Services,Andhra Pradesh,Health Department,https://health.andhrapradesh.gov.in/,104,Andhra Pradesh Health Directorate,24x7,health@andhrapradesh.gov.in
+341,Labour Issues,Haryana,Labour Department,https://labour.gov.in/,14434,Haryana Labour Commissioner,10AM-6PM,labour@haryana.gov.in
+342,Aadhaar Support,Assam,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Assam,24x7,help@uidai.gov.in
+343,Women Helpline,Punjab,Women & Child Development,https://wcd.punjab.gov.in/,181,Punjab WCD Directorate,24x7,wcd@punjab.gov.in
+344,Passport Services,Kerala,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Kerala,10AM-5PM,passportsupport@mea.gov.in
+345,RTI Helpline,West Bengal,RTI Portal,https://rtionline.gov.in/,1963,CIC West Bengal,10AM-6PM,rti@nic.in
+346,Cybercrime,Assam,Cyber Crime Police,https://cybercrime.gov.in/,1930,Assam Cyber Cell,24x7,cyber@assam.gov.in
+347,Child Welfare,Punjab,Childline India,https://childlineindia.org/,1098,Punjab ICDS Office,24x7,childline@nic.in
+348,Education Support,Telangana,Education Department,https://education.telangana.gov.in/,18001805522,Telangana School Education,10AM-6PM,edu@telangana.gov.in
+349,Legal Aid,Himachal Pradesh,Legal Services Authority,https://nalsa.gov.in/,15100,Himachal Pradesh Legal Aid HQ,10AM-5PM,nalsa@nic.in
+350,RTI Helpline,Haryana,RTI Portal,https://rtionline.gov.in/,1963,CIC Haryana,10AM-6PM,rti@nic.in
+351,Police Helpline,Arunachal Pradesh,Police Department,https://police.arunachalpradesh.gov.in/,112,Arunachal Pradesh Police HQ,24x7,police@arunachalpradesh.gov.in
+352,Education Support,Arunachal Pradesh,Education Department,https://education.arunachalpradesh.gov.in/,18001805522,Arunachal Pradesh School Education,10AM-6PM,edu@arunachalpradesh.gov.in
+353,Police Helpline,Mizoram,Police Department,https://police.mizoram.gov.in/,112,Mizoram Police HQ,24x7,police@mizoram.gov.in
+354,RTI Helpline,Goa,RTI Portal,https://rtionline.gov.in/,1963,CIC Goa,10AM-6PM,rti@nic.in
+355,Financial Assistance,Sikkim,Social Welfare,https://socialjustice.gov.in/,14567,Sikkim Social Welfare Dept,10AM-6PM,sw@sikkim.gov.in
+356,Domestic Violence,Bihar,Women Helpline,https://ncw.gov.in/,181,Bihar One Stop Centre,24x7,osc@bihar.gov.in
+357,Labour Issues,Meghalaya,Labour Department,https://labour.gov.in/,14434,Meghalaya Labour Commissioner,10AM-6PM,labour@meghalaya.gov.in
+358,Labour Issues,Kerala,Labour Department,https://labour.gov.in/,14434,Kerala Labour Commissioner,10AM-6PM,labour@kerala.gov.in
+359,Health Services,Telangana,Health Department,https://health.telangana.gov.in/,104,Telangana Health Directorate,24x7,health@telangana.gov.in
+360,Financial Assistance,Haryana,Social Welfare,https://socialjustice.gov.in/,14567,Haryana Social Welfare Dept,10AM-6PM,sw@haryana.gov.in
+361,Police Helpline,Meghalaya,Police Department,https://police.meghalaya.gov.in/,112,Meghalaya Police HQ,24x7,police@meghalaya.gov.in
+362,Cybercrime,Odisha,Cyber Crime Police,https://cybercrime.gov.in/,1930,Odisha Cyber Cell,24x7,cyber@odisha.gov.in
+363,Child Welfare,Rajasthan,Childline India,https://childlineindia.org/,1098,Rajasthan ICDS Office,24x7,childline@nic.in
+364,Health Services,Uttar Pradesh,Health Department,https://health.uttarpradesh.gov.in/,104,Uttar Pradesh Health Directorate,24x7,health@uttarpradesh.gov.in
+365,Education Support,Meghalaya,Education Department,https://education.meghalaya.gov.in/,18001805522,Meghalaya School Education,10AM-6PM,edu@meghalaya.gov.in
+366,Child Welfare,Karnataka,Childline India,https://childlineindia.org/,1098,Karnataka ICDS Office,24x7,childline@nic.in
+367,Health Services,Haryana,Health Department,https://health.haryana.gov.in/,104,Haryana Health Directorate,24x7,health@haryana.gov.in
+368,Cybercrime,Karnataka,Cyber Crime Police,https://cybercrime.gov.in/,1930,Karnataka Cyber Cell,24x7,cyber@karnataka.gov.in
+369,Domestic Violence,Goa,Women Helpline,https://ncw.gov.in/,181,Goa One Stop Centre,24x7,osc@goa.gov.in
+370,Housing Scheme,Madhya Pradesh,Housing Board,https://housingindia.gov.in/,1800-11-3377,Madhya Pradesh Housing Board,10AM-6PM,housing@madhyapradesh.gov.in
+371,Health Services,Odisha,Health Department,https://health.odisha.gov.in/,104,Odisha Health Directorate,24x7,health@odisha.gov.in
+372,Housing Scheme,Tripura,Housing Board,https://housingindia.gov.in/,1800-11-3377,Tripura Housing Board,10AM-6PM,housing@tripura.gov.in
+373,Legal Aid,Manipur,Legal Services Authority,https://nalsa.gov.in/,15100,Manipur Legal Aid HQ,10AM-5PM,nalsa@nic.in
+374,Health Services,Bihar,Health Department,https://health.bihar.gov.in/,104,Bihar Health Directorate,24x7,health@bihar.gov.in
+375,Cybercrime,Karnataka,Cyber Crime Police,https://cybercrime.gov.in/,1930,Karnataka Cyber Cell,24x7,cyber@karnataka.gov.in
+376,Passport Services,Odisha,Passport Seva,https://passportindia.gov.in/,1800-258-1800,Passport Office Odisha,10AM-5PM,passportsupport@mea.gov.in
+377,Education Support,Punjab,Education Department,https://education.punjab.gov.in/,18001805522,Punjab School Education,10AM-6PM,edu@punjab.gov.in
+378,Labour Issues,Punjab,Labour Department,https://labour.gov.in/,14434,Punjab Labour Commissioner,10AM-6PM,labour@punjab.gov.in
+379,Cybercrime,Manipur,Cyber Crime Police,https://cybercrime.gov.in/,1930,Manipur Cyber Cell,24x7,cyber@manipur.gov.in
+380,Child Welfare,Goa,Childline India,https://childlineindia.org/,1098,Goa ICDS Office,24x7,childline@nic.in
+381,Aadhaar Support,Punjab,UIDAI,https://uidai.gov.in/,1947,UIDAI Regional Office Punjab,24x7,help@uidai.gov.in
+382,Labour Issues,Tripura,Labour Department,https://labour.gov.in/,14434,Tripura Labour Commissioner,10AM-6PM,labour@tripura.gov.in
+383,Housing Scheme,Madhya Pradesh,Housing Board,https://housingindia.gov.in/,1800-11-3377,Madhya Pradesh Housing Board,10AM-6PM,housing@madhyapradesh.gov.in
+384,Legal Aid,Tripura,Legal Services Authority,https://nalsa.gov.in/,15100,Tripura Legal Aid HQ,10AM-5PM,nalsa@nic.in
+385,Labour Issues,Arunachal Pradesh,Labour Department,https://labour.gov.in/,14434,Arunachal Pradesh Labour Commissioner,10AM-6PM,labour@arunachalpradesh.gov.in

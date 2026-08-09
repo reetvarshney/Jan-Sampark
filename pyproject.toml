@@ -1,0 +1,12 @@
+[project]
+name = "jan-sampark"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.128.8",
+  "pydantic==2.13.4",
+  "python-multipart==0.0.20",
+]
+
+[tool.vercel]
+entrypoint = "api.index:app"

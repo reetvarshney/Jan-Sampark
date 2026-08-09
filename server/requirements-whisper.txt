@@ -1,0 +1,7 @@
+# Optional: server-side speech-to-text (large download — PyTorch + Whisper).
+# Install: pip install -r requirements-whisper.txt
+# Then set COMMUNITY_ASSISTANT_ENABLE_WHISPER=1 (or JAN_SAMPARK_ENABLE_WHISPER=1).
+
+openai-whisper>=20231117
+soundfile>=0.12.1
+numpy>=1.26.0

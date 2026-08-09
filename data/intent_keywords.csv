@@ -1,0 +1,9 @@
+intent_name,keywords
+scheme_agriculture,"farmer,farm,crop,kisan,agriculture,pm kisan,किसान,खेती,फसल"
+scheme_healthcare,"health,hospital,doctor,insurance,ayushman,medical,illness,स्वास्थ्य,इलाज,अस्पताल"
+scheme_education,"education,school,college,scholarship,student,study,शिक्षा,स्कूल,छात्रवृत्ति"
+scheme_housing,"house,home,housing,rent,awas,घर,मकान,आवास"
+scheme_business,"business,loan,startup,shop,enterprise,stand up,व्यापार,ऋण,दुकान"
+complaint_electricity,"electricity,power,bijli,light,bill,बिजली"
+complaint_water,"water,paani,jal,tap,complaint,पानी,जल,नल"
+info_general,"help,information,scheme,government,सरकार,मदद"

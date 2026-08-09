@@ -1,0 +1,17 @@
+complaint_text,intent,is_active
+I need help with PM Kisan farmer payment,scheme_agriculture,1
+My crop insurance and kisan credit query,scheme_agriculture,1
+Hospital bill and Ayushman card,scheme_healthcare,1
+Need health insurance for family,scheme_healthcare,1
+Scholarship for my daughter in college,scheme_education,1
+School fee waiver information,scheme_education,1
+Housing loan subsidy PMAY,scheme_housing,1
+Want to build a house under government scheme,scheme_housing,1
+Loan for small shop women entrepreneur,scheme_business,1
+Startup loan for SC category,scheme_business,1
+No electricity in our lane for 3 days,complaint_electricity,1
+Power cut complaint,complaint_electricity,1
+Dirty water supply in ward,complaint_water,1
+No tap water connection,complaint_water,1
+General information about government schemes,info_general,1
+How to apply for any yojana,info_general,1

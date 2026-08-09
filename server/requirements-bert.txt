@@ -1,0 +1,6 @@
+# Optional: DistilBERT intent classifier (set JAN_SAMPARK_ENABLE_BERT_INTENT=1)
+# pip install -r requirements.txt -r requirements-bert.txt
+torch>=2.0.0
+transformers>=4.36.0
+pandas>=2.0.0
+numpy>=1.24.0
